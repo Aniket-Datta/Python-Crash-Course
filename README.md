@@ -1,69 +1,208 @@
-# Python-Crash-Course
+# 🐍 Python-Crash-Course
 
-A hands-on playlist for learning Python by writing small programs and building a few real things. Each folder is one episode: short exercises in `foundations/`, longer builds in `projects/`, and environment notes in `toolkit/`.
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)](LICENSE)
+[![Episodes](https://img.shields.io/badge/Episodes-15-blue?style=for-the-badge)](#episode-details)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)](#contributing)
 
-Nothing here is a transcript — write your own versions, break them, fix them, and keep the notes that actually helped.
+A practical Python playlist built around small exercises and four larger builds — meant to be typed, run, broken, and fixed rather than read straight through.
 
-## Layout
+## 📋 Table of Contents
+
+- [Overview](#-overview)
+- [Playlist Map](#-playlist-map)
+- [Getting Started](#-getting-started)
+- [Prerequisites](#-prerequisites)
+- [Usage](#-usage)
+- [Episode Details](#-episode-details)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Acknowledgements](#-acknowledgements)
+
+## 🎯 Overview
+
+| Metric              | Count |
+| ------------------- | ----: |
+| **Episodes**        |    15 |
+| **Foundations**     |    11 |
+| **Builds**          |     4 |
+| **Support folders** |     1 |
+| **Python version**  | 3.10+ |
+
+This repository is a step-by-step practice map. The first track keeps each idea in its own short folder; the second track turns those ideas into larger projects. Every folder stands on its own, so you can jump around without following a strict order.
+
+## 🗺 Playlist Map
 
 ```text
-.
-├── foundations/   # short exercises, one idea per folder
-├── projects/      # multi-file builds
-├── toolkit/       # environment, editor and git notes
-└── LICENSE        # MIT license
+Track 1 - Foundations        → 11 episodes (setup → testing)
+  01 Setup & first script    → running code, printing, syntax
+  02 Variables & types       → strings, numbers, booleans
+  03 Lists                   → indexing and organizing values
+  04 List operations         → loops, ranges, slices
+  05 Conditionals            → if / elif / else logic
+  06 Dictionaries            → key-value data
+  07 Input & while           → prompts and validation
+  08 Functions               → arguments and return values
+  09 Classes                 → attributes and methods
+  10 Files & exceptions      → file I/O and error handling
+  11 Testing                 → keeping behavior honest
+
+Track 2 - Builds             → 4 projects (arcade → web app)
+  12 Arcade game             → game loop, state, scoring
+  13 Data visualization      → generating data and charts
+  14 Data from the web       → CSV, JSON, HTTP calls
+  15 Web app                 → routes, templates, accounts
+
+toolkit/                     → environment and git notes
 ```
 
-## Track 1 - Foundations
-
-| Done | # | Episode | What you practice |
-|:----:|:-:|---------|-------------------|
-| [ ] | 01 | Setup & first script | Running code, printing, basic syntax |
-| [ ] | 02 | Variables & types | Strings, numbers, booleans, formatting |
-| [ ] | 03 | Lists | Indexing, changing and organizing values |
-| [ ] | 04 | List operations | `for` loops, `range()`, slices, comprehensions |
-| [ ] | 05 | Conditionals | `if` / `elif` / `else`, comparisons |
-| [ ] | 06 | Dictionaries | Key-value data and iteration |
-| [ ] | 07 | Input & `while` | Prompts, validation, controlled loops |
-| [ ] | 08 | Functions | Arguments, return values, scope |
-| [ ] | 09 | Classes | Attributes, methods, small object models |
-| [ ] | 10 | Files & exceptions | Reading/writing files, `try` / `except` |
-| [ ] | 11 | Testing | `unittest`, keeping behavior honest |
-
-## Track 2 - Builds
-
-| Done | # | Project | What you practice |
-|:----:|:-:|---------|-------------------|
-| [ ] | 12 | Arcade game | Game loop, state, input, scoring |
-| [ ] | 13 | Data visualization | Generating data, charts, plotting libraries |
-| [ ] | 14 | Data from the web | CSV/JSON, HTTP calls, APIs |
-| [ ] | 15 | Web app | Routes, templates, accounts, deployment |
-
-## Running things
-
-Use the interpreter you set up in `toolkit/`:
+## 🚀 Getting Started
 
 ```powershell
-python --version
-cd foundations/02-variables-and-types
+# Clone the repository
+git clone https://github.com/Aniket-Datta/Python-Crash-Course.git
+cd Python-Crash-Course
+
+# Create and activate a virtual environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+# Run an episode script once you add one
+python foundations\02-variables-and-types\main.py
+```
+
+## 📋 Prerequisites
+
+- **Python 3.10+** ([download](https://python.org/downloads))
+- **pip** (ships with Python)
+- A code editor of your choice
+- Optional packages for the later builds
+
+Install the optional tooling in one go if you plan to tackle the builds:
+
+```powershell
+python -m pip install pytest requests matplotlib flask
+```
+
+## ▶️ Usage
+
+Each folder currently holds a `.gitkeep` placeholder. Add a `main.py` (or similar) inside the folder you are working on, then run it from the repo root with Python:
+
+```powershell
+cd foundations\03-lists
 python main.py
 ```
 
-If an episode needs extra packages, keep a `requirements.txt` inside that folder:
+Keep any folder-specific dependencies in a `requirements.txt` next to the script that needs them.
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+## 📖 Episode Details
+
+### 01 Setup & first script
+Check your Python install, run a tiny script, and get comfortable with the interpreter and basic syntax.
+
+### 02 Variables & types
+Store values in names, work with strings and numbers, and format output cleanly.
+
+### 03 Lists
+Build ordered collections, read and change items, and use lists to group related values.
+
+### 04 List operations
+Walk through lists with loops, generate ranges, take slices, and try compact comprehensions.
+
+### 05 Conditionals
+Make decisions with comparisons and `if` / `elif` / `else` branches.
+
+### 06 Dictionaries
+Model key-value information and iterate over keys, values, and pairs.
+
+### 07 Input & while
+Ask for user input, validate answers, and repeat work with controlled loops.
+
+### 08 Functions
+Package repeated logic into functions with clear arguments and return values.
+
+### 09 Classes
+Group data and behavior into small objects with attributes and methods.
+
+### 10 Files & exceptions
+Read and write files, then handle failures with `try` / `except` instead of crashing.
+
+### 11 Testing
+Write small checks so you notice when a change breaks earlier behavior.
+
+### 12 Arcade game
+Put input, state, and scoring together in a simple playable loop.
+
+### 13 Data visualization
+Generate sample data and turn it into charts you can actually read.
+
+### 14 Data from the web
+Load CSV or JSON files, call an HTTP endpoint, and make sense of the response.
+
+### 15 Web app
+Connect routes and templates into a small app with basic accounts.
+
+## 🛠 Tech Stack
+
+| Category   | Technologies |
+| ---------- | ------------ |
+| **Language** | Python 3.10+ |
+| **Core**     | Built-in types, functions, classes, file I/O |
+| **Testing**  | unittest, pytest |
+| **Data**     | requests, matplotlib |
+| **Web**      | Flask |
+| **Tooling**  | Git, virtual environments |
+
+## 📁 Project Structure
+
+```text
+Python-Crash-Course/
+├── foundations/
+│   ├── 01-setup-and-first-script/
+│   ├── 02-variables-and-types/
+│   ├── 03-lists/
+│   ├── 04-list-operations/
+│   ├── 05-conditionals/
+│   ├── 06-dictionaries/
+│   ├── 07-input-and-while-loops/
+│   ├── 08-functions/
+│   ├── 09-classes/
+│   ├── 10-files-and-exceptions/
+│   └── 11-testing/
+├── projects/
+│   ├── 01-arcade-game/
+│   ├── 02-data-visualization/
+│   ├── 03-data-from-the-web/
+│   └── 04-web-app/
+├── toolkit/
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
-## House rules
+## 🤝 Contributing
 
-- One idea per folder; scripts in a folder should run on their own.
-- Keep dependencies and setup notes next to the project that needs them, not at the root.
-- Add a short `README.md` to any folder that needs explanation.
-- Tick a box only when the episode actually runs, not when it is started.
+Pull requests are welcome. A small, focused episode is more useful than a large one.
 
-## License
+1. Fork this repository.
+2. Create a branch for the episode you want to add.
+3. Add your script and a short note inside the matching folder.
+4. Commit your change with a clear message.
+5. Open a pull request describing what you added.
 
-MIT — see [LICENSE](LICENSE). Use the code, keep the notice, build something.
+## 📄 License
+
+Licensed under MIT. The full text lives in [LICENSE](LICENSE).
+
+## ⭐ Acknowledgements
+
+- Built as a practice map for learning Python by writing code, not just reading it.
+- Thanks to everyone who shares small, runnable examples.
+
+---
+
+<p align="center">
+  <strong>Star the repo if this playlist helped you.</strong>
+</p>
