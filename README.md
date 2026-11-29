@@ -2,8 +2,8 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)](LICENSE)
-[![Episodes](https://img.shields.io/badge/Episodes-15-blue?style=for-the-badge)](#episode-details)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)](#contributing)
+[![Episodes](https://img.shields.io/badge/Episodes-15-blue?style=for-the-badge)](#-episode-details)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)](#-contributing)
 
 A practical Python playlist built around small exercises and four larger builds — meant to be typed, run, broken, and fixed rather than read straight through.
 
@@ -60,18 +60,25 @@ toolkit/                     → environment and git notes
 
 ## 🚀 Getting Started
 
-```powershell
-# Clone the repository
+```text
 git clone https://github.com/Aniket-Datta/Python-Crash-Course.git
 cd Python-Crash-Course
-
-# Create and activate a virtual environment
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-
-# Run an episode script once you add one
-python foundations\02-variables-and-types\main.py
 ```
+
+Create a private environment:
+
+| System | Create | Activate |
+| :--- | :--- | :--- |
+| Windows PowerShell | `python -m venv .venv` | `.\.venv\Scripts\Activate.ps1` |
+| Windows Command Prompt | `python -m venv .venv` | `.venv\Scripts\activate.bat` |
+| macOS / Linux | `python3 -m venv .venv` | `source .venv/bin/activate` |
+
+Run a script once you add one:
+
+| System | Command |
+| :--- | :--- |
+| Windows | `python foundations/02-variables-and-types/main.py` |
+| macOS / Linux | `python3 foundations/02-variables-and-types/main.py` |
 
 ## 📋 Prerequisites
 
@@ -82,18 +89,23 @@ python foundations\02-variables-and-types\main.py
 
 Install the optional tooling in one go if you plan to tackle the builds:
 
-```powershell
-python -m pip install pytest requests matplotlib flask
-```
+| System | Command |
+| :--- | :--- |
+| Windows | `python -m pip install pytest requests matplotlib flask` |
+| macOS / Linux | `python3 -m pip install pytest requests matplotlib flask` |
 
 ## ▶️ Usage
 
-Each folder currently holds a `.gitkeep` placeholder. Add a `main.py` (or similar) inside the folder you are working on, then run it from the repo root with Python:
+Episode folders hold a lesson file, a reference script, or a `.gitkeep` placeholder while they are empty. Write your own `main.py` (or similar) inside the folder you are working on, then run it from that folder:
 
-```powershell
-cd foundations\03-lists
-python main.py
+```text
+cd foundations/03-lists
 ```
+
+| System | Command |
+| :--- | :--- |
+| Windows | `python main.py` |
+| macOS / Linux | `python3 main.py` |
 
 Keep any folder-specific dependencies in a `requirements.txt` next to the script that needs them.
 
@@ -161,6 +173,9 @@ Connect routes and templates into a small app with basic accounts.
 Python-Crash-Course/
 ├── foundations/
 │   ├── 01-setup-and-first-script/
+│   │   ├── lesson-01.md
+│   │   └── solution/
+│   │       └── main.py
 │   ├── 02-variables-and-types/
 │   ├── 03-lists/
 │   ├── 04-list-operations/
@@ -178,19 +193,19 @@ Python-Crash-Course/
 │   └── 04-web-app/
 ├── toolkit/
 ├── .gitignore
+├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
 ```
 
 ## 🤝 Contributing
 
-Pull requests are welcome. A small, focused episode is more useful than a large one.
+Pull requests are welcome. A small, focused episode is more useful than a large one. The full guide lives in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-1. Fork this repository.
-2. Create a branch for the episode you want to add.
-3. Add your script and a short note inside the matching folder.
-4. Commit your change with a clear message.
-5. Open a pull request describing what you added.
+- Pick one folder and keep the change focused.
+- Write in plain language with commands that work on Windows, macOS, and Linux.
+- Add a runnable script and, when helpful, a `solution/` version.
+- Open a pull request describing what you added and how you checked it.
 
 ## 📄 License
 
