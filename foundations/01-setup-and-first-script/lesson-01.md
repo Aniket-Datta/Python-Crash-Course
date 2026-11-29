@@ -12,15 +12,15 @@ Works on **Windows**, **macOS**, and **Linux**. Pick the commands for your syste
 
 ## 📋 Contents
 
-- [What you need](#what-you-need)
-- [1. Check Python](#1-check-python)
-- [2. Know where you are](#2-know-where-you-are)
-- [3. Make a private space](#3-make-a-private-space)
-- [4. Write your first script](#4-write-your-first-script)
-- [5. What the code means](#5-what-the-code-means)
-- [6. When something goes wrong](#6-when-something-goes-wrong)
-- [7. Try these](#7-try-these)
-- [8. Quick check](#8-quick-check)
+- [What you need](#-what-you-need)
+- [1. Check Python](#-1-check-python)
+- [2. Know where you are](#-2-know-where-you-are)
+- [3. Make a private space](#-3-make-a-private-space)
+- [4. Write your first script](#-4-write-your-first-script)
+- [5. What the code means](#-5-what-the-code-means)
+- [6. When something goes wrong](#-6-when-something-goes-wrong)
+- [7. Try these](#-7-try-these)
+- [8. Quick check](#-8-quick-check)
 
 ---
 
