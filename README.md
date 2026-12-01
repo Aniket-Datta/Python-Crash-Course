@@ -174,8 +174,8 @@ Python-Crash-Course/
 ├── foundations/
 │   ├── 01-setup-and-first-script/
 │   │   ├── lesson-01.md
-│   │   └── solution/
-│   │       └── main.py
+│   │   └── exercises/
+│   │       └── ex01_first_script.py
 │   ├── 02-variables-and-types/
 │   ├── 03-lists/
 │   ├── 04-list-operations/
@@ -204,7 +204,7 @@ Pull requests are welcome. A small, focused episode is more useful than a large 
 
 - Pick one folder and keep the change focused.
 - Write in plain language with commands that work on Windows, macOS, and Linux.
-- Add a runnable script and, when helpful, a `solution/` version.
+- Add a runnable script and, when helpful, a small `exercises/` example.
 - Open a pull request describing what you added and how you checked it.
 
 ## 📄 License

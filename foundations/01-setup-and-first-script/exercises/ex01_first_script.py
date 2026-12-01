@@ -1,4 +1,4 @@
-# My first Python script
+﻿# My first Python script
 print("Hello from Python!")
 
 language = "Python"

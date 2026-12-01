@@ -12,7 +12,7 @@ Thanks for helping make this playlist better. You do not need to finish a whole 
 | Idea | What it looks like |
 | :--- | :--- |
 | Add a lesson | Fill an empty episode folder with a short guide |
-| Add a reference script | Put a working answer in `solution/main.py` |
+| Add a reference exercise | Put a working example in `exercises/ex01_name.py` |
 | Fix a typo | Correct a command, output, or explanation |
 | Improve portability | Make a command work on Windows, macOS, and Linux |
 | Tighten docs | Clarify a step without adding extra noise |
@@ -34,12 +34,12 @@ Each episode folder should feel the same. Keep it simple:
 ```text
 foundations/02-variables-and-types/
 ├── lesson-02.md
-└── solution/
-    └── main.py
+└── exercises/
+    └── ex01_name.py
 ```
 
 - `lesson-02.md` teaches the idea in plain language.
-- `solution/main.py` is the finished answer, so learners can try first.
+- `exercises/` holds small practice files, one per exercise.
 - If a folder is still empty, keep its `.gitkeep` until real files arrive.
 
 ---
