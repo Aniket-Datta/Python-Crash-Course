@@ -1,8 +1,7 @@
 name: Auto-merge Claude branches
 
-# Cloud sessions push unsigned commits to claude/* branches.
-# This checks the code, signs each commit with the repo signing key
-# (secret COMMIT_SIGNING_KEY), puts them on top of main and deletes the branch.
+# Cloud sessions push to claude/* branches.
+# This checks the code, puts the commits on top of main and deletes the branch.
 # Commits already on main (same change) are skipped, so a session that
 # pushes again later does not create duplicates.
 
@@ -19,7 +18,7 @@ concurrency:
 
 jobs:
   merge:
-    name: Check, sign and merge into main
+    name: Check and merge into main
     runs-on: ubuntu-latest
 
     steps:
@@ -36,35 +35,14 @@ jobs:
       - name: Check Python syntax
         run: python -m compileall -q foundations practice
 
-      - name: Set up identity and signing key
+      - name: Put commits on main and delete branch
         env:
           BRANCH: ${{ github.ref_name }}
-          SIGNING_KEY: ${{ secrets.COMMIT_SIGNING_KEY }}
         run: |
           # Commit as the author of the branch's commits.
-          git config --global user.name "$(git log -1 --format=%an "origin/$BRANCH")"
-          git config --global user.email "$(git log -1 --format=%ae "origin/$BRANCH")"
-          if [ -z "$SIGNING_KEY" ]; then
-            echo "::warning::COMMIT_SIGNING_KEY secret is not set; commits will be unsigned."
-            exit 0
-          fi
-          mkdir -p ~/.ssh
-          install -m 600 /dev/null ~/.ssh/signing_key
-          printf '%s\n' "$SIGNING_KEY" > ~/.ssh/signing_key
-          git config --global gpg.format ssh
-          git config --global user.signingkey ~/.ssh/signing_key
-          git config --global commit.gpgsign true
-
-      - name: Sign onto main and delete branch
-        env:
-          BRANCH: ${{ github.ref_name }}
-        run: |
+          git config user.name "$(git log -1 --format=%an "origin/$BRANCH")"
+          git config user.email "$(git log -1 --format=%ae "origin/$BRANCH")"
           git checkout -B work "origin/$BRANCH"
           git rebase --committer-date-is-author-date origin/main
-          git log --format='%h %G? %s' origin/main..HEAD || true
           git push origin HEAD:main
           git push origin --delete "$BRANCH"
-
-      - name: Remove signing key
-        if: always()
-        run: rm -f ~/.ssh/signing_key
