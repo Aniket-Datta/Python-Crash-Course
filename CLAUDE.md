@@ -15,6 +15,39 @@ This repo is a personal Python learning log. The owner often works from a phone
 - Note the space in `book questions` — quote paths in shell commands.
 - Keep the user's code exactly as they wrote it unless they ask for fixes. If it has a bug, tell them and ask before changing it.
 
+## When the user says "next"
+
+"next" (or "next 5", "next 3"…) means: write the next batch of foundations
+exercises from `foundations/EXERCISE-EXPANSION-REPORT.md`. Default batch = 5.
+Do it end to end without asking questions.
+
+1. **Pick the batch:** run `python3 toolkit/next_exercises.py 5`. It lists the next
+   missing exercises in report order, with file path, lesson, focus, task and
+   commit message. Do only those. Never skip ahead or redo existing files.
+2. **Learn the style:** read that episode's `lesson-NN.md` and 2 existing files in
+   its `exercises/` folder. Match their tone: short, beginner level, only concepts
+   taught up to that lesson, a few `#` comments where they help.
+3. **Write each file** following the report's rules:
+   - runnable alone with `python3 <file>`, prints visible output;
+   - no blocking `input()`: show it in a comment and simulate the value (Episode 07 pattern);
+   - stdlib only; Episode 11 may use `pytest`, but each file is self-contained
+     (code under test in the same file) and also runs as a script via a
+     `if __name__ == "__main__":` block that calls the tests and prints a result;
+   - create the `exercises/` folder if it doesn't exist (Episode 11).
+4. **Cross-verify each file** before committing it:
+   - run it and check the output really meets the report's "task" text;
+   - Episode 11: also `python3 -m pytest <file> -q` (run `pip install pytest` first if missing);
+   - reread the code as a reviewer: correct, matches focus, nothing beyond the lesson;
+   - fix and rerun until it passes. If you cannot make it pass, stop the batch there,
+     commit only the passing files, and explain what failed.
+5. **Commit one file per commit** with the exact message from the script, e.g.
+   `Add Episode 01 exercise 2` (episode zero-padded, exercise number not).
+   `git add` only that one file — running exercises can create files (e.g. JSON in
+   Episode 10); never commit those.
+6. **Push once** after all commits in the batch: `python3 -m compileall -q foundations practice`, then push.
+7. **Reply briefly:** a table of the files with ✅ and their output, then
+   "N left — say next to continue."
+
 ## Before committing
 
 1. Run the file: `python3 "<path>"` and show the output in your reply.
