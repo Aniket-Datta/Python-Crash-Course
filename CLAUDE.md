@@ -24,6 +24,9 @@ This repo is a personal Python learning log. The owner often works from a phone
 ## Commits
 
 - One commit per exercise.
+- Commit as the owner, not as Claude. Before the first commit in a session run:
+  `git config user.name "Aniket-Datta"` and
+  `git config user.email "aniket.datta0333@gmail.com"`.
 - No AI attribution anywhere: no `Co-Authored-By` lines, no "Generated with Claude"
   text, no session links, and don't mention Claude in commit messages.
 - Message style (match history):
