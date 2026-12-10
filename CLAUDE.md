@@ -60,6 +60,11 @@ Do it end to end without asking questions.
 - Commit as the owner, not as Claude. Before the first commit in a session run:
   `git config user.name "Aniket-Datta"` and
   `git config user.email "aniket.datta0333@gmail.com"`.
+- Do not sign commits (the cloud signing key isn't on the owner's GitHub account,
+  so signed commits show "Unverified"). In the same setup step run:
+  `git config commit.gpgsign false` and `git config tag.gpgsign false`.
+  Check with `git log -1 --format=%G?` after the first commit: it must print `N`.
+  If it doesn't, use `git -c commit.gpgsign=false commit ...` for every commit.
 - No AI attribution anywhere: no `Co-Authored-By` lines, no "Generated with Claude"
   text, no session links, and don't mention Claude in commit messages.
 - Message style (match history):
