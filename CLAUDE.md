@@ -59,7 +59,9 @@ Do it end to end without asking questions.
 - One commit per exercise.
 - Commit as the owner, not as Claude. Before the first commit in a session run:
   `git config user.name "Aniket-Datta"` and
-  `git config user.email "aniket.datta0333@gmail.com"`.
+  `git config user.email "91494389+Aniket-Datta@users.noreply.github.com"`.
+  Use this GitHub noreply address, never a personal email: the account blocks
+  pushes that expose a private email (GH007 "push declined due to email privacy").
 - Do not sign commits (the cloud signing key isn't on the owner's GitHub account,
   so signed commits show "Unverified"). The owner re-signs them from their PC
   later. In the same setup step run:
