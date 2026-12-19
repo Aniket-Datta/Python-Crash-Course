@@ -1,11 +1,14 @@
-"""List the next exercises still missing from the expansion report.
+"""List the next exercises still missing from the expansion reports.
 
 Usage:
     python3 toolkit/next_exercises.py        # next 5
     python3 toolkit/next_exercises.py 10     # next 10
     python3 toolkit/next_exercises.py all    # everything left
 
-An exercise counts as done when its file exists in the episode's exercises/ folder.
+Scans the foundations report first, then the intermediate report, so "next"
+flows from one track into the next once a track is complete.
+
+An exercise counts as done when its file exists in the module's exercises/ folder.
 """
 
 import re
@@ -13,21 +16,24 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPORT = ROOT / "foundations" / "EXERCISE-EXPANSION-REPORT.md"
 
-EPISODE_HEADER = re.compile(r"^## Episode (\d{2}) - ")
+# Each track: the report header word, its report file, and the folder that
+# holds its numbered module directories. Scanned in this order.
+TRACKS = [
+    ("Episode", ROOT / "foundations" / "EXERCISE-EXPANSION-REPORT.md", ROOT / "foundations"),
+    ("Module", ROOT / "intermediate" / "EXERCISE-EXPANSION-REPORT.md", ROOT / "intermediate"),
+]
+
 TABLE_ROW = re.compile(r"^\|\s*(\d{2})\s*\|\s*(ex\d{2}_\w+\.py)\s*\|([^|]*)\|([^|]*)\|")
 
 
-def find_episode_dir(episode):
-    matches = sorted((ROOT / "foundations").glob(f"{episode}-*"))
-    return matches[0] if matches else None
-
-
-def pending_exercises():
+def pending_for_track(label, report, root):
+    if not report.exists():
+        return
+    header_re = re.compile(rf"^## {label} (\d{{2}}) - ")
     episode = None
-    for line in REPORT.read_text(encoding="utf-8").splitlines():
-        header = EPISODE_HEADER.match(line)
+    for line in report.read_text(encoding="utf-8").splitlines():
+        header = header_re.match(line)
         if header:
             episode = header.group(1)
             continue
@@ -35,19 +41,27 @@ def pending_exercises():
         if not (episode and row):
             continue
         number, filename, focus, task = (part.strip() for part in row.groups())
-        episode_dir = find_episode_dir(episode)
+        matches = sorted(root.glob(f"{episode}-*"))
+        episode_dir = matches[0] if matches else None
         if episode_dir is None:
             continue
         path = episode_dir / "exercises" / filename
         if not path.exists():
+            lesson = next(episode_dir.glob("lesson-*.md"), None)
             yield {
+                "label": label,
                 "episode": episode,
                 "number": int(number),
                 "path": path.relative_to(ROOT).as_posix(),
-                "lesson": next(episode_dir.glob("lesson-*.md"), None),
+                "lesson": lesson.relative_to(ROOT).as_posix() if lesson else "-",
                 "focus": focus,
                 "task": task,
             }
+
+
+def pending_exercises():
+    for track in TRACKS:
+        yield from pending_for_track(*track)
 
 
 def main():
@@ -58,18 +72,17 @@ def main():
         items = items[: int(arg)]
 
     if not items:
-        print("All exercises in the report are done.")
+        print("All exercises in the reports are done.")
         return
 
     print(f"{total} exercise(s) left. Next {len(items)}:\n")
     for item in items:
-        lesson = item["lesson"].relative_to(ROOT).as_posix() if item["lesson"] else "-"
-        print(f"Episode {item['episode']} exercise {item['number']}")
+        print(f"{item['label']} {item['episode']} exercise {item['number']}")
         print(f"  file:    {item['path']}")
-        print(f"  lesson:  {lesson}")
+        print(f"  lesson:  {item['lesson']}")
         print(f"  focus:   {item['focus']}")
         print(f"  task:    {item['task']}")
-        print(f"  commit:  Add Episode {item['episode']} exercise {item['number']}\n")
+        print(f"  commit:  Add {item['label']} {item['episode']} exercise {item['number']}\n")
 
 
 if __name__ == "__main__":

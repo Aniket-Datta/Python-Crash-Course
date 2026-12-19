@@ -10,6 +10,7 @@ This repo is a personal Python learning log. The owner often works from a phone
 | Book exercises | `practice/book questions/<topic>/` | `N-short-name.py` (next number in that folder, e.g. `5-name-cases.py`) |
 | String drills | `practice/string/` | `NN-st.py` |
 | Playlist episodes | `foundations/NN-topic/exercises/` | `exNN_short_name.py` |
+| Intermediate track | `intermediate/NN-topic/exercises/` | `exNN_short_name.py` |
 
 - If the user names a new topic, create the folder (e.g. `practice/book questions/lists/`) and start at `1-`.
 - Note the space in `book questions` — quote paths in shell commands.
@@ -17,13 +18,17 @@ This repo is a personal Python learning log. The owner often works from a phone
 
 ## When the user says "next"
 
-"next" (or "next 5", "next 3"…) means: write the next batch of foundations
-exercises from `foundations/EXERCISE-EXPANSION-REPORT.md`. Default batch = 5.
-Do it end to end without asking questions.
+"next" (or "next 5", "next 3"…) means: write the next batch of exercises from
+the expansion reports. Default batch = 5. Do it end to end without asking
+questions.
 
 1. **Pick the batch:** run `python3 toolkit/next_exercises.py 5`. It lists the next
    missing exercises in report order, with file path, lesson, focus, task and
-   commit message. Do only those. Never skip ahead or redo existing files.
+   commit message. Do only those. Never skip ahead or redo existing files. The
+   helper scans `foundations/EXERCISE-EXPANSION-REPORT.md` first, then
+   `intermediate/EXERCISE-EXPANSION-REPORT.md`, so "next" flows into the
+   intermediate track once foundations is finished. Intermediate items are
+   headed `Module NN` and commit as `Add Module NN exercise N`.
 2. **Learn the style:** read that episode's `lesson-NN.md` and 2 existing files in
    its `exercises/` folder. Match their tone: short, beginner level, only concepts
    taught up to that lesson, a few `#` comments where they help.
@@ -51,7 +56,7 @@ Do it end to end without asking questions.
 ## Before committing
 
 1. Run the file: `python3 "<path>"` and show the output in your reply.
-2. Run `python3 -m compileall -q foundations practice` (same check as CI).
+2. Run `python3 -m compileall -q foundations intermediate practice` (same check as CI).
 3. Never commit `__pycache__/` or `.pyc` files.
 
 ## Commits
@@ -73,6 +78,7 @@ Do it end to end without asking questions.
 - Message style (match history):
   - `Add book practice: <topic> <short name>` — e.g. `Add book practice: variables famous quote 2`
   - `Add Episode NN exercise N`
+  - `Add Module NN exercise N` — intermediate track
 - Push when done. Pushing to your `claude/...` branch is fine: the
   `auto-merge-claude` workflow checks it and merges it into `main` automatically.
   Do not open a pull request unless asked.

@@ -22,4 +22,4 @@ jobs:
           python-version: "3.12"
 
       - name: Check Python syntax
-        run: python -m compileall -q foundations practice
+        run: python -m compileall -q foundations intermediate practice

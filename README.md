@@ -156,6 +156,11 @@ Load CSV or JSON files, call an HTTP endpoint, and make sense of the response.
 ### 15 Web app
 Connect routes and templates into a small app with basic accounts.
 
+### Bonus: Intermediate track
+Extra stdlib-only topics beyond the playlist, in `intermediate/`: modules & imports,
+sets, comprehensions & generators, string formatting, dates & times, and advanced OOP.
+Each module has a lesson and its own set of exercises.
+
 ## 🛠 Tech Stack
 
 | Category   | Technologies |
