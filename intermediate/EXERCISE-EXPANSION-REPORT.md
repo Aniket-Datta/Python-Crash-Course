@@ -1,0 +1,176 @@
+# Intermediate Track Exercise Report
+
+Generated: 2026-12-19
+Scope: `Python-Crash-Course/intermediate/*/exercises/`
+Goal: **20 exercises per module** (small, runnable `.py` files, one focus each).
+
+Bonus track beyond the 11 foundations episodes. Same rules as the foundations
+rounds: runnable alone with `python3 <file>`, visible output, no blocking
+`input()` (simulate it as in Episode 07), stdlib only, one commit per file.
+Each exercise uses only concepts from its module's lesson (and earlier
+foundations episodes). If a small tool the lesson doesn't show is needed,
+use it and explain it in a one-line `#` comment.
+
+Commit message style: `Add Module NN exercise N` (module zero-padded).
+
+## Module 01 - modules (ex01-ex20)
+
+Lesson focus: import, from-import, as, standard library, `__name__`.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_import_math.py | import | Import math; print sqrt(144) and pi. |
+| 02 | ex02_from_import.py | from import | `from math import ceil, floor`; print both for 4.3. |
+| 03 | ex03_import_as.py | alias | `import random as rnd`; print rnd.randint(1, 6). |
+| 04 | ex04_random_choice.py | random.choice | Pick a random day from a list of 7 days. |
+| 05 | ex05_random_shuffle.py | random.shuffle | Shuffle a list of 5 numbers and print it. |
+| 06 | ex06_math_tools.py | math functions | Show ceil, floor, and round of 7.6. |
+| 07 | ex07_statistics_mean.py | statistics | Import mean and median; print both for a list. |
+| 08 | ex08_math_constants.py | constants | Print math.pi and math.e. |
+| 09 | ex09_random_sample.py | random.sample | Draw 3 unique lottery numbers from 1-49. |
+| 10 | ex10_string_module.py | string constants | Print string.ascii_lowercase and string.digits. |
+| 11 | ex11_name_guard.py | __name__ | Define greet(); run a demo under the __main__ guard. |
+| 12 | ex12_power_and_gcd.py | math.pow/gcd | Print math.pow(2, 10) and math.gcd(24, 36). |
+| 13 | ex13_random_seed.py | random.seed | Seed with 42, then print two randints (repeatable). |
+| 14 | ex14_multiple_imports.py | several modules | Use math and random together in one small calc. |
+| 15 | ex15_dice_roller.py | module + loop | Roll two dice 5 times with random; print each total. |
+| 16 | ex16_mean_of_randoms.py | combine | Make 10 random numbers, print their mean. |
+| 17 | ex17_math_floor_div.py | math vs // | Compare math.floor(7/2) with 7 // 2. |
+| 18 | ex18_import_specific_pi.py | from import pi | `from math import pi`; area of a circle r=3. |
+| 19 | ex19_choice_from_dict.py | random + dict | Pick a random key from a dict of capitals. |
+| 20 | ex20_toolbox_summary.py | combine all | Use math, random and statistics in one summary script. |
+
+## Module 02 - sets (ex01-ex20)
+
+Lesson focus: set creation, add/discard, union/intersection/difference, membership.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_make_set.py | create | Make a set with a duplicate; show it drops the duplicate. |
+| 02 | ex02_empty_set.py | set() | Create an empty set with set(); add 3 items. |
+| 03 | ex03_add_discard.py | add/discard | Add two items, discard one, print the set. |
+| 04 | ex04_membership.py | in | Check two values against a set of banned words. |
+| 05 | ex05_union.py | union | Union of two hobby sets with `|`. |
+| 06 | ex06_intersection.py | intersection | Common friends of two people with `&`. |
+| 07 | ex07_difference.py | difference | Items in set a but not b with `-`. |
+| 08 | ex08_symmetric_difference.py | ^ | Items in exactly one of two sets with `^`. |
+| 09 | ex09_dedupe_list.py | set(list) | Remove duplicates from a list, print sorted. |
+| 10 | ex10_count_unique.py | len(set) | Count unique words in a sentence. |
+| 11 | ex11_subset_check.py | <= | Check if one set is a subset of another. |
+| 12 | ex12_set_from_string.py | set of chars | Unique letters in a word, sorted. |
+| 13 | ex13_common_tags.py | intersection | Tags shared by 2 articles. |
+| 14 | ex14_all_tags.py | union | All tags across 3 articles. |
+| 15 | ex15_remove_stopwords.py | difference | Remove stopwords from a word set. |
+| 16 | ex16_set_update.py | update | Use update() to add many items at once. |
+| 17 | ex17_set_loop.py | loop | Loop over a set and print each item sorted. |
+| 18 | ex18_unique_visitors.py | dedupe | Count unique visitor IDs from a list with repeats. |
+| 19 | ex19_set_comparison.py | compare | Show two sets with same items are equal regardless of order. |
+| 20 | ex20_set_summary.py | combine all | Two sets: print union, intersection, difference, sizes. |
+
+## Module 03 - comprehensions-and-generators (ex01-ex20)
+
+Lesson focus: list/dict/set comprehensions, conditionals, nested, generators, yield.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_list_comprehension.py | list comp | Squares of 1-10 in one line. |
+| 02 | ex02_filter_comprehension.py | if filter | Even numbers from 1-20 in a comprehension. |
+| 03 | ex03_transform_strings.py | method in comp | Uppercase a list of names in a comprehension. |
+| 04 | ex04_dict_comprehension.py | dict comp | Map numbers 1-5 to their squares. |
+| 05 | ex05_set_comprehension.py | set comp | First letters of a list of names as a set. |
+| 06 | ex06_conditional_expression.py | x if c else y | Label numbers even/odd in a comprehension. |
+| 07 | ex07_nested_comprehension.py | nested | Build all (x, y) pairs for x,y in range(3). |
+| 08 | ex08_flatten_list.py | flatten | Flatten a list of lists with a comprehension. |
+| 09 | ex09_lengths_dict.py | dict comp | Map each word to its length. |
+| 10 | ex10_generator_expression.py | gen expr | Sum squares 1-1000 with a generator expression. |
+| 11 | ex11_yield_countdown.py | yield | Generator counting down from n to 1. |
+| 12 | ex12_yield_evens.py | yield | Generator giving the first n even numbers. |
+| 13 | ex13_comp_with_function.py | call in comp | Apply a function to each item in a comprehension. |
+| 14 | ex14_filter_words.py | filter | Keep only words longer than 4 letters. |
+| 15 | ex15_grid_coordinates.py | nested | 3x3 grid of "r,c" strings. |
+| 16 | ex16_dict_from_two_lists.py | zip + dict comp | Pair names and scores into a dict (zip, commented). |
+| 17 | ex17_generator_fibonacci.py | yield | Generator yielding the first n Fibonacci numbers. |
+| 18 | ex18_comp_vs_loop.py | compare | Same result with a loop and a comprehension. |
+| 19 | ex19_unique_lengths.py | set comp | Set of distinct word lengths. |
+| 20 | ex20_comprehension_summary.py | combine all | Use a list, dict and generator comprehension in one script. |
+
+## Module 04 - string-formatting (ex01-ex20)
+
+Lesson focus: f-strings, format specs, alignment, join/split, multiline.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_fstring_basics.py | f-string | Greet someone using an f-string. |
+| 02 | ex02_two_decimals.py | .2f | Print a price to 2 decimal places. |
+| 03 | ex03_thousands_separator.py | , | Print 1234567 with thousands separators. |
+| 04 | ex04_percent_format.py | .0% | Print 0.875 as a percentage. |
+| 05 | ex05_left_align.py | <width | Left-align 3 words in a width of 10. |
+| 06 | ex06_right_align.py | >width | Right-align 3 numbers in a width of 8. |
+| 07 | ex07_center_align.py | ^width | Center a title in a width of 20. |
+| 08 | ex08_zero_padding.py | 0N | Print 7, 42, 100 each padded to 3 digits. |
+| 09 | ex09_join_words.py | join | Join a list of words with ", ". |
+| 10 | ex10_split_sentence.py | split | Split a sentence and print the word count. |
+| 11 | ex11_table_rows.py | alignment | Print a 3-row aligned name/score table. |
+| 12 | ex12_multiline_string.py | triple quotes | Print a 3-line address with one string. |
+| 13 | ex13_currency_format.py | combine | Format a total as "Rs 1,234.50". |
+| 14 | ex14_expression_in_fstring.py | f-string expr | Put a calculation directly inside an f-string. |
+| 15 | ex15_padding_numbers_table.py | width + decimals | Table of items with right-aligned prices to 2dp. |
+| 16 | ex16_repeat_and_join.py | join + repeat | Make a divider line and join rows under it. |
+| 17 | ex17_split_csv_line.py | split(",") | Split "a,b,c" into fields and print each. |
+| 18 | ex18_name_initials.py | format + join | Turn "ada lovelace" into "A.L." using split. |
+| 19 | ex19_progress_bar.py | repeat + format | Print a text progress bar for 60% using "#" and "-". |
+| 20 | ex20_receipt_formatting.py | combine all | Print an aligned receipt with prices and a total. |
+
+## Module 05 - dates-and-times (ex01-ex20)
+
+Lesson focus: datetime, date, timedelta, strftime, strptime.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_today.py | date.today | Print today's date (output will vary). |
+| 02 | ex02_date_parts.py | .year/.month/.day | Print the parts of today's date. |
+| 03 | ex03_build_date.py | date(y,m,d) | Build a fixed date and print it. |
+| 04 | ex04_weekday_name.py | strftime %A | Print the weekday name of a fixed date. |
+| 05 | ex05_formatted_date.py | strftime | Format a date as dd/mm/yyyy. |
+| 06 | ex06_days_between.py | subtraction | Days between two fixed dates. |
+| 07 | ex07_add_days.py | timedelta | Add 30 days to a fixed date. |
+| 08 | ex08_subtract_days.py | timedelta | Subtract 7 days from a fixed date. |
+| 09 | ex09_month_name.py | strftime %B | Print the month name of a fixed date. |
+| 10 | ex10_parse_date.py | strptime | Parse "2024-05-01" and print the year. |
+| 11 | ex11_datetime_now.py | datetime | Build a datetime with hour and minute; print it. |
+| 12 | ex12_age_in_days.py | subtraction | Days from a fixed birthday to a fixed date. |
+| 13 | ex13_next_week.py | timedelta | Print the date 7 days after a fixed date. |
+| 14 | ex14_is_weekend.py | weekday() | Check if a fixed date is a weekend. |
+| 15 | ex15_countdown_days.py | subtraction | Days remaining to a fixed deadline from a fixed date. |
+| 16 | ex16_format_long_date.py | strftime | Print "May 01, 2024" from a date. |
+| 17 | ex17_parse_and_reformat.py | strptime+strftime | Parse one format and print another. |
+| 18 | ex18_week_of_dates.py | timedelta loop | Print 7 consecutive dates from a start date. |
+| 19 | ex19_days_in_year.py | subtraction | Days from Jan 1 to Dec 31 of one year. |
+| 20 | ex20_event_summary.py | combine all | From a fixed event date print weekday, formatted date, days away. |
+
+## Module 06 - advanced-oop (ex01-ex20)
+
+Lesson focus: __str__, __repr__, __eq__, @property, class attributes, classmethod/staticmethod.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_str_method.py | __str__ | Class with __str__; print an instance. |
+| 02 | ex02_repr_method.py | __repr__ | Class with __repr__; show it in a list. |
+| 03 | ex03_eq_method.py | __eq__ | Two equal objects compare equal with ==. |
+| 04 | ex04_property_area.py | @property | Circle.area as a property. |
+| 05 | ex05_property_full_name.py | @property | Person.full_name from first and last. |
+| 06 | ex06_class_attribute.py | class attr | Count instances with a shared class attribute. |
+| 07 | ex07_classmethod_constructor.py | @classmethod | Alternative constructor with cls. |
+| 08 | ex08_staticmethod.py | @staticmethod | Utility method that uses no self. |
+| 09 | ex09_str_and_eq.py | combine dunders | Class with both __str__ and __eq__. |
+| 10 | ex10_property_celsius.py | @property | Temperature.fahrenheit computed from celsius. |
+| 11 | ex11_bank_property.py | @property | Account.balance_display formatted via property. |
+| 12 | ex12_rectangle_area_perimeter.py | two properties | Rectangle with area and perimeter properties. |
+| 13 | ex13_instance_counter_reset.py | class attr + classmethod | Count instances; classmethod resets the count. |
+| 14 | ex14_vector_eq.py | __eq__ | Vector equality by components. |
+| 15 | ex15_money_str.py | __str__ | Money class prints like "Rs 50.00". |
+| 16 | ex16_classmethod_from_string.py | @classmethod | Build an object from "x,y" text. |
+| 17 | ex17_staticmethod_validator.py | @staticmethod | Static method validates an email has "@". |
+| 18 | ex18_property_read_only.py | @property | A property with no setter (computed each time). |
+| 19 | ex19_playlist_length.py | @property | Playlist.total_minutes summed via property. |
+| 20 | ex20_class_summary.py | combine all | Class using __str__, __eq__, a @property and a class attribute. |
