@@ -2,7 +2,8 @@
 
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
-Goal: **20 exercises per module** (small, runnable `.py` files, one focus each).
+Goal: **20 exercises per module**, with a **round 2 (ex21-ex26)** added to
+Modules 01-03 (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
 rounds: runnable alone with `python3 <file>`, visible output, no blocking
@@ -13,7 +14,7 @@ use it and explain it in a one-line `#` comment.
 
 Commit message style: `Add Module NN exercise N` (module zero-padded).
 
-## Module 01 - modules (ex01-ex20)
+## Module 01 - modules (ex01-ex26)
 
 Lesson focus: import, from-import, as, standard library, `__name__`.
 
@@ -40,7 +41,18 @@ Lesson focus: import, from-import, as, standard library, `__name__`.
 | 19 | ex19_choice_from_dict.py | random + dict | Pick a random key from a dict of capitals. |
 | 20 | ex20_toolbox_summary.py | combine all | Use math, random and statistics in one summary script. |
 
-## Module 02 - sets (ex01-ex20)
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_hypotenuse.py | math.sqrt | Hypotenuse of a 3,4 right triangle (5.0). |
+| 22 | ex22_random_letters.py | random + string | Build a 5-letter code with random.choice (varies). |
+| 23 | ex23_coin_flips.py | random + loop | Flip a coin 10 times and count heads (varies). |
+| 24 | ex24_number_summary.py | statistics | Print mean, median and range of a number list. |
+| 25 | ex25_reduce_fraction.py | math.gcd | Reduce 24/36 to 2/3 using gcd. |
+| 26 | ex26_own_module_demo.py | __name__ | Two functions with a __main__ guard demo. |
+
+## Module 02 - sets (ex01-ex26)
 
 Lesson focus: set creation, add/discard, union/intersection/difference, membership.
 
@@ -67,7 +79,18 @@ Lesson focus: set creation, add/discard, union/intersection/difference, membersh
 | 19 | ex19_set_comparison.py | compare | Show two sets with same items are equal regardless of order. |
 | 20 | ex20_set_summary.py | combine all | Two sets: print union, intersection, difference, sizes. |
 
-## Module 03 - comprehensions-and-generators (ex01-ex20)
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_superset_check.py | superset >= | Check a set contains all required items. |
+| 22 | ex22_shared_letters.py | chars + intersection | Letters shared by two words, sorted. |
+| 23 | ex23_only_in_each.py | difference | Items unique to each of two sets (both ways). |
+| 24 | ex24_merge_unique.py | union | Merge two lists into one sorted, unique list. |
+| 25 | ex25_disjoint_check.py | no overlap | Show two sets share nothing (empty intersection). |
+| 26 | ex26_skills_three_sets.py | 3-set maths | Common and combined items across three sets. |
+
+## Module 03 - comprehensions-and-generators (ex01-ex26)
 
 Lesson focus: list/dict/set comprehensions, conditionals, nested, generators, yield.
 
@@ -93,6 +116,17 @@ Lesson focus: list/dict/set comprehensions, conditionals, nested, generators, yi
 | 18 | ex18_comp_vs_loop.py | compare | Same result with a loop and a comprehension. |
 | 19 | ex19_unique_lengths.py | set comp | Set of distinct word lengths. |
 | 20 | ex20_comprehension_summary.py | combine all | Use a list, dict and generator comprehension in one script. |
+
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_cubes_list.py | list comp | Cubes of 1-5 in one line. |
+| 22 | ex22_even_squares.py | filter + map | Squares of the even numbers 1-10. |
+| 23 | ex23_price_with_tax.py | dict comp | Add 10% tax to each price in a dict. |
+| 24 | ex24_longest_word.py | gen expr + max | Longest word length via a generator expression. |
+| 25 | ex25_yield_squares.py | yield | Generator yielding the first n squares. |
+| 26 | ex26_count_vowels.py | gen expr + sum | Count the vowels in a word. |
 
 ## Module 04 - string-formatting (ex01-ex20)
 
