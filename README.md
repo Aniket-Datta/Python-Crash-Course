@@ -158,7 +158,8 @@ Connect routes and templates into a small app with basic accounts.
 
 ### Bonus: Intermediate track
 Extra stdlib-only topics beyond the playlist, in `intermediate/`: modules & imports,
-sets, comprehensions & generators, string formatting, dates & times, and advanced OOP.
+sets, comprehensions & generators, string formatting, dates & times, advanced OOP,
+regular expressions, CSV files, and decorators.
 Each module has a lesson and its own set of exercises.
 
 ## 🛠 Tech Stack
