@@ -2,8 +2,9 @@
 
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
-Goal: **26 exercises per module**: round 1 (ex01-ex20) plus a **round 2
-(ex21-ex26)** (small, runnable `.py` files, one focus each).
+Goal: **26 exercises per module** for Modules 01-06: round 1 (ex01-ex20) plus
+a **round 2 (ex21-ex26)**. Modules 07-09 have round 1 only, **20 each**
+(small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
 rounds: runnable alone with `python3 <file>`, visible output, no blocking
@@ -241,3 +242,86 @@ Lesson focus: __str__, __repr__, __eq__, @property, class attributes, classmetho
 | 24 | ex24_shared_discount.py | class attr | Change a class attribute once and show every object's price change. |
 | 25 | ex25_time_from_minutes.py | @classmethod + __str__ | Build a Time from 135 minutes and print "02:15". |
 | 26 | ex26_shopping_cart.py | combine all | Cart of Item objects with a total property, __str__ and a static price check. |
+
+## Module 07 - regular-expressions (ex01-ex20)
+
+Lesson focus: re.search, re.findall, re.fullmatch, re.sub, re.split, groups.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_first_number.py | re.search | Find the first number in a sentence. |
+| 02 | ex02_no_match.py | None check | Search for a number in text that has none; print a friendly message. |
+| 03 | ex03_all_numbers.py | re.findall | List every number in a sentence. |
+| 04 | ex04_sum_prices.py | findall + int | Find all prices in a text and add them up. |
+| 05 | ex05_capital_words.py | [A-Z] | Find the words that start with a capital letter. |
+| 06 | ex06_find_vowels.py | character set | Find every vowel in a word and count them. |
+| 07 | ex07_starts_with.py | ^ | Check which lines start with "Error". |
+| 08 | ex08_ends_with.py | $ + escaped dot | Print only the file names that end in ".py". |
+| 09 | ex09_optional_letter.py | ? | Match both "color" and "colour". |
+| 10 | ex10_whole_word.py | word edge | Find "cat" as a whole word, not inside "category". |
+| 11 | ex11_check_pin.py | re.fullmatch | Check which of 3 texts are exactly 4 digits. |
+| 12 | ex12_check_username.py | fullmatch + {} | Accept usernames of 3 to 8 letters, digits or underscores. |
+| 13 | ex13_either_word.py | alternation | Find every "cat" or "dog" in a sentence. |
+| 14 | ex14_page_range.py | groups | Get both numbers from "Pages 12-30" and print the page count. |
+| 15 | ex15_named_groups.py | named groups | Get the day, month and year from "15-08-2024" by name. |
+| 16 | ex16_hide_digits.py | re.sub | Replace every digit in a phone number with "*". |
+| 17 | ex17_clean_spaces.py | re.sub | Turn repeated spaces into single spaces. |
+| 18 | ex18_split_mixed.py | re.split | Split "red, green;blue" on commas and semicolons. |
+| 19 | ex19_ignore_case.py | re.IGNORECASE | Count "python" in any mix of upper and lower case. |
+| 20 | ex20_log_summary.py | combine all | From 4 log lines, extract the level and message and count the errors. |
+
+## Module 08 - csv-files (ex01-ex20)
+
+Lesson focus: csv.reader, csv.writer, DictReader, DictWriter, headers, converting text to numbers.
+
+Exercises that create a file must delete it at the end with `Path.unlink()`.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_read_rows.py | csv.reader | Read CSV text with io.StringIO and print each row. |
+| 02 | ex02_skip_header.py | next | Print the header, then the data rows separately. |
+| 03 | ex03_one_column.py | index | Print only the names column. |
+| 04 | ex04_count_rows.py | loop | Count the data rows, without the header. |
+| 05 | ex05_sum_column.py | int | Add up a marks column. |
+| 06 | ex06_average_column.py | float | Average a price column to 2 decimal places. |
+| 07 | ex07_dict_reader.py | DictReader | Print "name scored marks" using column names. |
+| 08 | ex08_filter_rows.py | DictReader + if | Print the students who scored 80 or more. |
+| 09 | ex09_highest_marks.py | DictReader + loop | Find the student with the highest marks. |
+| 10 | ex10_write_rows.py | csv.writer | Write 3 rows to io.StringIO and print the text. |
+| 11 | ex11_write_file.py | writer + with | Write a real CSV file, read it back, then delete it. |
+| 12 | ex12_append_row.py | mode "a" | Add a row to an existing file, print it all, then delete the file. |
+| 13 | ex13_dict_writer.py | DictWriter | Write 2 dictionaries with a header and print the text. |
+| 14 | ex14_comma_in_value.py | quotes | Read a value containing a comma; compare with split(","). |
+| 15 | ex15_semicolon_file.py | delimiter | Read data separated by semicolons. |
+| 16 | ex16_rows_to_dict.py | csv + dict | Build a dictionary of name to marks. |
+| 17 | ex17_group_totals.py | csv + dict | Total the spending for each category. |
+| 18 | ex18_add_column.py | reader + writer | Add a "result" column of pass or fail and print the new CSV. |
+| 19 | ex19_skip_bad_rows.py | try/except | Skip rows whose marks are not numbers and say which. |
+| 20 | ex20_sales_report.py | combine all | Read sales, work out each row's total and print an aligned report. |
+
+## Module 09 - decorators (ex01-ex20)
+
+Lesson focus: functions as values, closures, @decorator, *args/**kwargs, functools.wraps, decorator arguments.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_function_in_variable.py | functions as values | Store a function in a variable and call it. |
+| 02 | ex02_pass_function.py | function argument | Pass two different functions to one function that calls them. |
+| 03 | ex03_functions_in_dict.py | dict of functions | Pick add or subtract from a dictionary and call it. |
+| 04 | ex04_inner_function.py | nested function | Define and call a function inside another function. |
+| 05 | ex05_make_greeter.py | closure | Return greeting functions for "Hello" and "Namaste". |
+| 06 | ex06_make_counter.py | nonlocal | A counter function that goes up each time it is called. |
+| 07 | ex07_wrap_by_hand.py | wrapping | Wrap a function without the @ sign. |
+| 08 | ex08_first_decorator.py | @decorator | Print a line before and after a function using @. |
+| 09 | ex09_any_arguments.py | *args/**kwargs | One decorator used on two functions with different arguments. |
+| 10 | ex10_return_value.py | return | Decorate add(2, 3) and still get 5 back. |
+| 11 | ex11_keep_name.py | functools.wraps | Compare __name__ with and without wraps. |
+| 12 | ex12_shout.py | change result | A decorator that makes the returned text uppercase. |
+| 13 | ex13_count_calls.py | nonlocal | Print how many times a function has been called. |
+| 14 | ex14_time_function.py | time.perf_counter | Print how long a function took (output will vary). |
+| 15 | ex15_positive_only.py | check arguments | Refuse negative numbers before calling the function. |
+| 16 | ex16_repeat.py | decorator argument | Run a function 3 times with @repeat(3). |
+| 17 | ex17_add_tag.py | decorator argument | Wrap returned text in a tag with @tag("b"). |
+| 18 | ex18_two_decorators.py | stacking | Use two decorators on one function and show the order. |
+| 19 | ex19_simple_cache.py | closure + dict | Save results so a repeated call skips the work. |
+| 20 | ex20_login_required.py | combine all | Only run a function if the user is logged in; use wraps and any arguments. |
