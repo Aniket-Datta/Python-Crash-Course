@@ -2,8 +2,8 @@
 
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
-Goal: **20 exercises per module**, with a **round 2 (ex21-ex26)** added to
-Modules 01-03 (small, runnable `.py` files, one focus each).
+Goal: **26 exercises per module**: round 1 (ex01-ex20) plus a **round 2
+(ex21-ex26)** (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
 rounds: runnable alone with `python3 <file>`, visible output, no blocking
@@ -128,7 +128,7 @@ Lesson focus: list/dict/set comprehensions, conditionals, nested, generators, yi
 | 25 | ex25_yield_squares.py | yield | Generator yielding the first n squares. |
 | 26 | ex26_count_vowels.py | gen expr + sum | Count the vowels in a word. |
 
-## Module 04 - string-formatting (ex01-ex20)
+## Module 04 - string-formatting (ex01-ex26)
 
 Lesson focus: f-strings, format specs, alignment, join/split, multiline.
 
@@ -155,7 +155,18 @@ Lesson focus: f-strings, format specs, alignment, join/split, multiline.
 | 19 | ex19_progress_bar.py | repeat + format | Print a text progress bar for 60% using "#" and "-". |
 | 20 | ex20_receipt_formatting.py | combine all | Print an aligned receipt with prices and a total. |
 
-## Module 05 - dates-and-times (ex01-ex20)
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_bar_chart.py | repeat + alignment | Text bar chart with aligned names, "#" bars and numbers. |
+| 22 | ex22_times_table_grid.py | nested loop + width | Print a 5x5 times table with right-aligned columns. |
+| 23 | ex23_mask_card_number.py | slice + repeat | Show "1234567812345678" as 12 "*" then the last 4 digits. |
+| 24 | ex24_title_box.py | center + repeat | Print a title centered inside a box of "*". |
+| 25 | ex25_date_from_parts.py | zero padding + join | Turn 5, 3, 2024 into "05/03/2024". |
+| 26 | ex26_marks_report.py | split + percent | Split "name,marks" lines into an aligned table with percentages. |
+
+## Module 05 - dates-and-times (ex01-ex26)
 
 Lesson focus: datetime, date, timedelta, strftime, strptime.
 
@@ -182,7 +193,18 @@ Lesson focus: datetime, date, timedelta, strftime, strptime.
 | 19 | ex19_days_in_year.py | subtraction | Days from Jan 1 to Dec 31 of one year. |
 | 20 | ex20_event_summary.py | combine all | From a fixed event date print weekday, formatted date, days away. |
 
-## Module 06 - advanced-oop (ex01-ex20)
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_leap_year_check.py | timedelta | Use the day after Feb 28 to tell if 2023 and 2024 are leap years. |
+| 22 | ex22_next_friday.py | weekday() + loop | Find the first Friday after a fixed date. |
+| 23 | ex23_meeting_length.py | datetime subtraction | Minutes between a meeting's start and end time. |
+| 24 | ex24_sort_date_strings.py | strptime + sort | Sort "dd/mm/yyyy" strings from oldest to newest. |
+| 25 | ex25_overdue_books.py | compare dates | Print which books are past their due date on a fixed day. |
+| 26 | ex26_count_weekdays.py | weekday() + loop | Count the Monday-Friday days in a fixed month. |
+
+## Module 06 - advanced-oop (ex01-ex26)
 
 Lesson focus: __str__, __repr__, __eq__, @property, class attributes, classmethod/staticmethod.
 
@@ -208,3 +230,14 @@ Lesson focus: __str__, __repr__, __eq__, @property, class attributes, classmetho
 | 18 | ex18_property_read_only.py | @property | A property with no setter (computed each time). |
 | 19 | ex19_playlist_length.py | @property | Playlist.total_minutes summed via property. |
 | 20 | ex20_class_summary.py | combine all | Class using __str__, __eq__, a @property and a class attribute. |
+
+### Round 2 (ex21-ex26)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_product_total.py | @property | Product.total from price and quantity; change quantity and print it again. |
+| 22 | ex22_repr_and_str.py | __repr__ + __str__ | One class with both; print the object, then a list of it. |
+| 23 | ex23_find_in_list.py | __eq__ | Use "in" to find an equal object in a list. |
+| 24 | ex24_shared_discount.py | class attr | Change a class attribute once and show every object's price change. |
+| 25 | ex25_time_from_minutes.py | @classmethod + __str__ | Build a Time from 135 minutes and print "02:15". |
+| 26 | ex26_shopping_cart.py | combine all | Cart of Item objects with a total property, __str__ and a static price check. |
