@@ -2,8 +2,8 @@
 
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
-Goal: **26 exercises per module** for Modules 01-06: round 1 (ex01-ex20) plus
-a **round 2 (ex21-ex26)**. Modules 07-09 have round 1 only, **20 each**
+Goal: round 1 (ex01-ex20) plus a **round 2** in every module: **26 exercises**
+(ex21-ex26) for Modules 01-06 and **29 exercises** (ex21-ex29) for Modules 07-09
 (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
@@ -243,7 +243,7 @@ Lesson focus: __str__, __repr__, __eq__, @property, class attributes, classmetho
 | 25 | ex25_time_from_minutes.py | @classmethod + __str__ | Build a Time from 135 minutes and print "02:15". |
 | 26 | ex26_shopping_cart.py | combine all | Cart of Item objects with a total property, __str__ and a static price check. |
 
-## Module 07 - regular-expressions (ex01-ex20)
+## Module 07 - regular-expressions (ex01-ex29)
 
 Lesson focus: re.search, re.findall, re.fullmatch, re.sub, re.split, groups.
 
@@ -270,7 +270,21 @@ Lesson focus: re.search, re.findall, re.fullmatch, re.sub, re.split, groups.
 | 19 | ex19_ignore_case.py | re.IGNORECASE | Count "python" in any mix of upper and lower case. |
 | 20 | ex20_log_summary.py | combine all | From 4 log lines, extract the level and message and count the errors. |
 
-## Module 08 - csv-files (ex01-ex20)
+### Round 2 (ex21-ex29)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_find_emails.py | findall | Find every email address in a text. |
+| 22 | ex22_date_tuples.py | findall + groups | Get each date in a text as a (day, month, year) tuple. |
+| 23 | ex23_swap_names.py | sub + groups | Turn "Lovelace, Ada" into "Ada Lovelace". |
+| 24 | ex24_find_hashtags.py | findall + group | List the hashtags in a post without the "#". |
+| 25 | ex25_long_words.py | open-ended {} | Find the words with 6 or more letters. |
+| 26 | ex26_keep_letters.py | negated set | Remove everything except letters and spaces. |
+| 27 | ex27_check_time.py | fullmatch + alternation | Check which texts are real 24-hour times. |
+| 28 | ex28_word_counts.py | findall + dict | Count each word, ignoring case and punctuation. |
+| 29 | ex29_order_parser.py | combine all | Read order lines with named groups, total them and report bad lines. |
+
+## Module 08 - csv-files (ex01-ex29)
 
 Lesson focus: csv.reader, csv.writer, DictReader, DictWriter, headers, converting text to numbers.
 
@@ -299,7 +313,21 @@ Exercises that create a file must delete it at the end with `Path.unlink()`.
 | 19 | ex19_skip_bad_rows.py | try/except | Skip rows whose marks are not numbers and say which. |
 | 20 | ex20_sales_report.py | combine all | Read sales, work out each row's total and print an aligned report. |
 
-## Module 09 - decorators (ex01-ex20)
+### Round 2 (ex21-ex29)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_sort_rows.py | reader + sort | Print students from highest to lowest marks. |
+| 22 | ex22_unique_cities.py | DictReader + set | List each city once, sorted. |
+| 23 | ex23_count_by_group.py | csv + dict | Count how many books each author has. |
+| 24 | ex24_pick_columns.py | reader + writer | Copy only the name and city columns to a new CSV. |
+| 25 | ex25_missing_values.py | empty cells | Treat an empty marks cell as "not given" and average the rest. |
+| 26 | ex26_tab_separated.py | delimiter | Turn comma-separated text into tab-separated text. |
+| 27 | ex27_join_two_files.py | two CSVs + dict | Look up each student's city from a second CSV. |
+| 28 | ex28_raise_prices.py | DictReader + DictWriter | Raise every price by 10% and print the new CSV. |
+| 29 | ex29_class_report.py | combine all | Save marks to a file, read them back, print a report, delete the file. |
+
+## Module 09 - decorators (ex01-ex29)
 
 Lesson focus: functions as values, closures, @decorator, *args/**kwargs, functools.wraps, decorator arguments.
 
@@ -325,3 +353,17 @@ Lesson focus: functions as values, closures, @decorator, *args/**kwargs, functoo
 | 18 | ex18_two_decorators.py | stacking | Use two decorators on one function and show the order. |
 | 19 | ex19_simple_cache.py | closure + dict | Save results so a repeated call skips the work. |
 | 20 | ex20_login_required.py | combine all | Only run a function if the user is logged in; use wraps and any arguments. |
+
+### Round 2 (ex21-ex29)
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 21 | ex21_make_power.py | closure | Build square and cube functions from one maker function. |
+| 22 | ex22_apply_to_list.py | function argument | Apply any function to every item in a list. |
+| 23 | ex23_show_arguments.py | *args/**kwargs | Print the arguments a function was called with. |
+| 24 | ex24_round_result.py | decorator argument | Round a function's result with @round_to(2). |
+| 25 | ex25_safe_divide.py | try/except | Print a friendly message instead of crashing on division by zero. |
+| 26 | ex26_call_limit.py | argument + nonlocal | Allow a function to run only twice with @limit(2). |
+| 27 | ex27_register_commands.py | dict + decorator | Collect functions in a dictionary with @command. |
+| 28 | ex28_running_total.py | closure + nonlocal | A function that remembers the total spent so far. |
+| 29 | ex29_decorator_summary.py | combine all | Stack a call logger and @repeat(2) on one function. |
