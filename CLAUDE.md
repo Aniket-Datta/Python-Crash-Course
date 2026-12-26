@@ -16,9 +16,10 @@ This repo is a personal Python learning log. The owner often works from a phone
   Its files are never committed to this repo; this repo only stores a link to one of its commits.
   - In a cloud session on this repo, do not add practice files. Ask the user to start
     a session on the `practice-exercises` repo instead.
-  - On the owner's PC: commit and push inside `practice/` (branch `main`). A local Git
-    hook then commits and pushes `Update practice submodule` here, so don't do that by
-    hand. If the link didn't change, read `.git/practice-hook.log` for the reason.
+  - On the owner's PC: commit and push inside `practice/` or the separate
+    `../practice-exercises` clone (branch `main`). A local Git hook then updates the other
+    copy, and commits and pushes `Bump practice submodule to <short id>` here, so don't do
+    that by hand. If the link didn't change, read `.git/practice-hook.log` for the reason.
   - Folders in that repo sit at its root: `book questions/` and `string/`.
 - If the user names a new topic, create the folder (e.g. `practice/book questions/lists/`) and start at `1-`.
 - Note the space in `book questions` — quote paths in shell commands.
