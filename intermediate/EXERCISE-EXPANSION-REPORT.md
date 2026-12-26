@@ -2,8 +2,8 @@
 
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
-Goal: round 1 (ex01-ex20) plus a **round 2** in every module: **26 exercises**
-(ex21-ex26) for Modules 01-06 and **29 exercises** (ex21-ex29) for Modules 07-09
+Goal: **26 exercises** for each of Modules 01-06 and **29 exercises** for each of
+Modules 07-09 (round 1 plus round 2). Modules 10-12 have round 1 only, **20 each**
 (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
@@ -367,3 +367,87 @@ Lesson focus: functions as values, closures, @decorator, *args/**kwargs, functoo
 | 27 | ex27_register_commands.py | dict + decorator | Collect functions in a dictionary with @command. |
 | 28 | ex28_running_total.py | closure + nonlocal | A function that remembers the total spent so far. |
 | 29 | ex29_decorator_summary.py | combine all | Stack a call logger and @repeat(2) on one function. |
+
+## Module 10 - collections (ex01-ex20)
+
+Lesson focus: Counter, most_common, defaultdict, deque, maxlen, namedtuple.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_count_votes.py | Counter | Count votes in a list; show that a missing item is 0. |
+| 02 | ex02_count_letters.py | Counter + string | Count the letters in a word. |
+| 03 | ex03_top_words.py | most_common | Print the 2 most common words in a sentence. |
+| 04 | ex04_add_sales.py | Counter + | Add two days of sales together. |
+| 05 | ex05_stock_left.py | Counter - | Subtract sold items from stock and print what is left. |
+| 06 | ex06_update_counter.py | update | Count a first list, then add a second list to the same counter. |
+| 07 | ex07_same_letters.py | compare Counters | Check if two words use exactly the same letters. |
+| 08 | ex08_group_by_letter.py | defaultdict(list) | Group names by their first letter. |
+| 09 | ex09_total_by_category.py | defaultdict(int) | Add up spending for each category. |
+| 10 | ex10_unique_by_group.py | defaultdict(set) | Collect the unique cities for each country. |
+| 11 | ex11_dict_vs_defaultdict.py | compare | Group words by length with a normal dict, then with defaultdict. |
+| 12 | ex12_ticket_queue.py | append + popleft | Serve 3 people in the order they arrived. |
+| 13 | ex13_front_and_back.py | appendleft + pop | Add and remove at both ends; print after each step. |
+| 14 | ex14_recent_pages.py | maxlen | Keep only the last 3 pages visited. |
+| 15 | ex15_take_turns.py | rotate | Rotate 3 players so each one goes first once. |
+| 16 | ex16_undo_typing.py | deque as history | Type 3 words, then undo the last one. |
+| 17 | ex17_point_tuple.py | namedtuple | Make a Point and print its parts by name. |
+| 18 | ex18_book_records.py | list of namedtuples | Print the books with more than 300 pages. |
+| 19 | ex19_changed_copy.py | _replace | Change the price in a copy; show the original is the same. |
+| 20 | ex20_shop_summary.py | combine all | Use namedtuple sales, Counter and defaultdict to summarise a shop's day. |
+
+## Module 11 - dataclasses (ex01-ex20)
+
+Lesson focus: @dataclass, type hints, defaults, field, __post_init__, frozen, order, asdict, replace.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_first_dataclass.py | @dataclass | Make a Movie with a title and year and print it. |
+| 02 | ex02_compare_objects.py | __eq__ for free | Show that two objects with equal fields are equal. |
+| 03 | ex03_class_vs_dataclass.py | compare | Write the same class by hand and as a dataclass; print both. |
+| 04 | ex04_default_values.py | defaults | Make drinks with and without giving a size. |
+| 05 | ex05_change_a_field.py | attributes | Change one field and print the object again. |
+| 06 | ex06_list_field.py | default_factory | Show that two carts do not share a list. |
+| 07 | ex07_add_method.py | methods | Add a method that returns a friendly description. |
+| 08 | ex08_total_property.py | @property | Product total from price and quantity. |
+| 09 | ex09_list_of_objects.py | list + loop | Print the students who scored 80 or more. |
+| 10 | ex10_check_values.py | __post_init__ | Refuse a negative price with ValueError and catch it. |
+| 11 | ex11_computed_field.py | field(init=False) | Work out a rectangle's area when it is created. |
+| 12 | ex12_clean_text.py | __post_init__ | Strip spaces and title-case a name on creation. |
+| 13 | ex13_frozen_point.py | frozen | Try to change a frozen object and catch the error. |
+| 14 | ex14_sort_scores.py | order | Sort scores from lowest to highest. |
+| 15 | ex15_to_dictionary.py | asdict | Turn an object into a dictionary and print one value. |
+| 16 | ex16_from_dictionary.py | ** unpacking | Build objects from a list of dictionaries. |
+| 17 | ex17_changed_copy.py | replace | Copy a user with a new city; show the original is the same. |
+| 18 | ex18_nested_objects.py | dataclass in dataclass | A Person with an Address; print the city. |
+| 19 | ex19_save_as_json.py | asdict + json | Turn an object into JSON text and back into an object. |
+| 20 | ex20_library_summary.py | combine all | A Library holding Book objects with an add method, a total property and a printed list. |
+
+## Module 12 - sqlite-databases (ex01-ex20)
+
+Lesson focus: connect, CREATE TABLE, INSERT with ?, SELECT, WHERE, ORDER BY, UPDATE, DELETE, GROUP BY, JOIN.
+
+Use `":memory:"` so no file is left behind. An exercise that needs a real file
+must close the connection and delete the file at the end with `Path.unlink()`.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_create_table.py | CREATE TABLE | Make a students table, add one row and print it. |
+| 02 | ex02_insert_with_marks.py | ? values | Add 2 rows using ? and print them. |
+| 03 | ex03_insert_many.py | executemany | Add 3 rows from a list at once. |
+| 04 | ex04_loop_over_rows.py | SELECT + loop | Print "name scored marks" for every row. |
+| 05 | ex05_filter_rows.py | WHERE | Print the students who scored more than 80. |
+| 06 | ex06_sort_rows.py | ORDER BY | Print students from highest to lowest marks. |
+| 07 | ex07_top_two.py | LIMIT | Print only the top 2 students. |
+| 08 | ex08_find_one.py | fetchone | Look up one name that exists and one that does not. |
+| 09 | ex09_search_names.py | LIKE | Find the names that start with "A". |
+| 10 | ex10_count_and_average.py | COUNT + AVG | Print the number of students and their average. |
+| 11 | ex11_update_row.py | UPDATE | Change one student's marks; print before and after. |
+| 12 | ex12_delete_row.py | DELETE + rowcount | Delete one row and print how many were deleted. |
+| 13 | ex13_automatic_ids.py | PRIMARY KEY | Add 3 tasks and show their automatic ids. |
+| 14 | ex14_columns_by_name.py | sqlite3.Row | Read columns by name instead of by position. |
+| 15 | ex15_no_duplicates.py | UNIQUE | Try to add the same email twice and catch the error. |
+| 16 | ex16_undo_on_error.py | with connection | Show that an error undoes every change in the block. |
+| 17 | ex17_group_totals.py | GROUP BY + SUM | Total the spending for each category. |
+| 18 | ex18_join_tables.py | JOIN | Print each book with its author's name. |
+| 19 | ex19_save_to_file.py | real file | Save a row, reopen the file to read it, then delete the file. |
+| 20 | ex20_task_manager.py | combine all | Functions to add, finish and list tasks in one table. |
