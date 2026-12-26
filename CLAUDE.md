@@ -12,11 +12,13 @@ This repo is a personal Python learning log. The owner often works from a phone
 | Playlist episodes | `foundations/NN-topic/exercises/` | `exNN_short_name.py` |
 | Intermediate track | `intermediate/NN-topic/exercises/` | `exNN_short_name.py` |
 
-- **`practice/` is not on `main`.** It lives only on the `practice-exercises` branch.
-  For book exercises and string drills: `git fetch origin`, check out `practice-exercises`,
-  add the file, run `python3 -m compileall -q practice`, then commit and push to that
-  branch. Never add `practice/` to `main` or to a `claude/...` branch (those are merged
-  into `main` automatically). If you cannot push to `practice-exercises`, stop and tell the user.
+- **`practice/` is a submodule**: a separate private repo, `Aniket-Datta/practice-exercises`.
+  Its files are never committed to this repo; this repo only stores a link to one of its commits.
+  - In a cloud session on this repo, do not add practice files. Ask the user to start
+    a session on the `practice-exercises` repo instead.
+  - On the owner's PC: commit and push inside `practice/` first (branch `main`), then
+    `git add practice` here, commit as `Update practice submodule` and push.
+  - Folders in that repo sit at its root: `book questions/` and `string/`.
 - If the user names a new topic, create the folder (e.g. `practice/book questions/lists/`) and start at `1-`.
 - Note the space in `book questions` — quote paths in shell commands.
 - Keep the user's code exactly as they wrote it unless they ask for fixes. If it has a bug, tell them and ask before changing it.
