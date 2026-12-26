@@ -18,8 +18,8 @@ This repo is a personal Python learning log. The owner often works from a phone
     a session on the `practice-exercises` repo instead.
   - On the owner's PC: `practice/` here is read-only (Git hooks block commits and pushes).
     Commit and push in the separate `../practice-exercises` clone (branch `main`). A local
-    hook then updates `practice/`, and commits and pushes `Bump practice submodule to
-    <short id>` here, so don't do that by hand. If the link didn't change, read
+    hook then updates `practice/`, and commits and pushes `Bump practice submodule from
+    <old id> to <new id> (N commits)` here, so don't do that by hand. If the link didn't change, read
     `.git/practice-hook.log` for the reason.
   - Folders in that repo sit at its root: `book questions/` and `string/`.
 - If the user names a new topic, create the folder (e.g. `practice/book questions/lists/`) and start at `1-`.
