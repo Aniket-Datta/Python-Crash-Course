@@ -3,7 +3,7 @@
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
 Goal: **26 exercises** for each of Modules 01-06 and **29 exercises** for each of
-Modules 07-09 (round 1 plus round 2). Modules 10-12 have round 1 only, **20 each**
+Modules 07-09 (round 1 plus round 2). Modules 10-14 have round 1 only, **20 each**
 (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
@@ -451,3 +451,57 @@ must close the connection and delete the file at the end with `Path.unlink()`.
 | 18 | ex18_join_tables.py | JOIN | Print each book with its author's name. |
 | 19 | ex19_save_to_file.py | real file | Save a row, reopen the file to read it, then delete the file. |
 | 20 | ex20_task_manager.py | combine all | Functions to add, finish and list tasks in one table. |
+
+## Module 13 - iteration-tools (ex01-ex20)
+
+Lesson focus: enumerate, zip, lambda, sorting with key, map, filter, any, all, reversed, itertools.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_numbered_list.py | enumerate | Print a shopping list numbered from 1. |
+| 02 | ex02_find_positions.py | enumerate + if | Print every index where a value appears in a list. |
+| 03 | ex03_pair_lists.py | zip | Print names next to their marks from two lists. |
+| 04 | ex04_lists_to_dict.py | dict + zip | Build a dictionary from two lists. |
+| 05 | ex05_uneven_lists.py | zip_longest | Pair two lists of different lengths; compare with zip. |
+| 06 | ex06_small_lambda.py | lambda | Write the same function with def and with lambda. |
+| 07 | ex07_sort_by_length.py | key=len | Sort words from shortest to longest. |
+| 08 | ex08_sort_by_marks.py | key + reverse | Sort (name, marks) tuples from highest to lowest. |
+| 09 | ex09_sort_two_rules.py | tuple key | Sort by marks high to low, then by name. |
+| 10 | ex10_sort_dictionaries.py | key + dict | Sort a list of product dictionaries by price. |
+| 11 | ex11_cheapest_and_dearest.py | min/max + key | Find the cheapest and the most expensive product. |
+| 12 | ex12_map_prices.py | map | Add 10% to every price; show the comprehension too. |
+| 13 | ex13_filter_words.py | filter | Keep only the words longer than 4 letters. |
+| 14 | ex14_any_and_all.py | any + all | Check if any student failed and if all passed. |
+| 15 | ex15_countdown.py | reversed | Print a countdown, then a word backwards. |
+| 16 | ex16_join_lists.py | chain | Loop over three lists as if they were one. |
+| 17 | ex17_all_outfits.py | product | Print every shirt and trouser combination. |
+| 18 | ex18_match_pairs.py | combinations | List every match when 4 teams each play once. |
+| 19 | ex19_running_balance.py | accumulate | Print the balance after each deposit and withdrawal. |
+| 20 | ex20_race_results.py | combine all | Pair runners with times, sort them and print numbered places. |
+
+## Module 14 - errors-and-context-managers (ex01-ex20)
+
+Lesson focus: raise, else, finally, custom exceptions, raise from, __enter__/__exit__, contextmanager, suppress.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_raise_error.py | raise | Refuse a negative age with ValueError and catch it. |
+| 02 | ex02_separate_errors.py | several except blocks | Give a different message for ValueError and ZeroDivisionError. |
+| 03 | ex03_one_except.py | except with a tuple | Catch two error types with one except. |
+| 04 | ex04_else_and_finally.py | else + finally | Show which parts run for a good and a bad value. |
+| 05 | ex05_first_custom_error.py | class + Exception | Make a TooYoungError and catch it. |
+| 06 | ex06_error_with_data.py | __init__ + super | A LowBalanceError that knows how much money is missing. |
+| 07 | ex07_error_family.py | parent and child errors | Catch two different shop errors with their parent. |
+| 08 | ex08_clearer_error.py | raise from | Turn a KeyError into a clearer error and print the cause. |
+| 09 | ex09_raise_again.py | plain raise | Print a note, then pass the same error on. |
+| 10 | ex10_collect_errors.py | list of errors | Check a form and report every problem at once. |
+| 11 | ex11_first_with_block.py | __enter__ + __exit__ | Print a line when a with block starts and ends. |
+| 12 | ex12_always_closes.py | __exit__ after an error | Show that the end runs even when the block fails. |
+| 13 | ex13_with_timer.py | time.perf_counter | A Timer class that prints how long the block took (varies). |
+| 14 | ex14_hide_an_error.py | return True | A with block that hides only ZeroDivisionError. |
+| 15 | ex15_short_way.py | @contextmanager | Write a start and end message with yield. |
+| 16 | ex16_yield_a_value.py | yield value | Hand a list to "with ... as" and print it at the end. |
+| 17 | ex17_change_and_restore.py | finally | Change a setting inside the block and put it back after. |
+| 18 | ex18_ignore_missing_file.py | suppress | Delete a file that may not exist, without a crash. |
+| 19 | ex19_catch_printed_text.py | redirect_stdout | Store what a function prints in a variable. |
+| 20 | ex20_safe_transfer.py | combine all | Move money between accounts with a custom error; undo it if it fails. |
