@@ -3,7 +3,7 @@
 Generated: 2026-12-19
 Scope: `Python-Crash-Course/intermediate/*/exercises/`
 Goal: **26 exercises** for each of Modules 01-06 and **29 exercises** for each of
-Modules 07-09 (round 1 plus round 2). Modules 10-14 have round 1 only, **20 each**
+Modules 07-09 (round 1 plus round 2). Modules 10-16 have round 1 only, **20 each**
 (small, runnable `.py` files, one focus each).
 
 Bonus track beyond the 11 foundations episodes. Same rules as the foundations
@@ -505,3 +505,59 @@ Lesson focus: raise, else, finally, custom exceptions, raise from, __enter__/__e
 | 18 | ex18_ignore_missing_file.py | suppress | Delete a file that may not exist, without a crash. |
 | 19 | ex19_catch_printed_text.py | redirect_stdout | Store what a function prints in a variable. |
 | 20 | ex20_safe_transfer.py | combine all | Move money between accounts with a custom error; undo it if it fails. |
+
+## Module 15 - recursion-and-algorithms (ex01-ex20)
+
+Lesson focus: recursion, base cases, linear search, binary search, bubble, selection and insertion sort.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_countdown.py | base case | Count down from 5 to 1, then print "Go!". |
+| 02 | ex02_factorial.py | return value | Work out 5! with recursion; check it with a loop. |
+| 03 | ex03_add_up_list.py | first + rest | Add up a list without a loop or sum(). |
+| 04 | ex04_power.py | smaller step | Work out 2 to the power of 5 without **. |
+| 05 | ex05_reverse_text.py | string slices | Reverse a word with recursion. |
+| 06 | ex06_palindrome.py | two ends | Check if words read the same backwards. |
+| 07 | ex07_count_digits.py | // 10 | Count the digits of a number without str(). |
+| 08 | ex08_fibonacci.py | two calls | Print the first 10 Fibonacci numbers. |
+| 09 | ex09_flatten_list.py | nested lists | Turn a list with lists inside into one flat list. |
+| 10 | ex10_folder_tree.py | nested dictionary | Print a pretend folder tree with indents. |
+| 11 | ex11_no_base_case.py | RecursionError | Show what happens without a base case and catch the error. |
+| 12 | ex12_linear_search.py | check every item | Find a name in a list; return -1 if it is missing. |
+| 13 | ex13_find_largest.py | loop + compare | Find the largest number without max(). |
+| 14 | ex14_binary_search.py | halving | Find a number in a sorted list by cutting it in half. |
+| 15 | ex15_count_steps.py | compare searches | Count the checks linear and binary search need for 1000 numbers. |
+| 16 | ex16_bubble_sort.py | swap neighbours | Sort a list and print it after each round. |
+| 17 | ex17_selection_sort.py | find the smallest | Sort by picking the smallest item left each time. |
+| 18 | ex18_insertion_sort.py | slide into place | Sort by placing each item where it belongs. |
+| 19 | ex19_pair_with_total.py | two ends of a sorted list | Find two numbers that add up to a target. |
+| 20 | ex20_contact_book.py | combine all | Sort contacts with your own sort, then find one with binary search. |
+
+## Module 16 - files-and-folders (ex01-ex20)
+
+Lesson focus: pathlib, TemporaryDirectory, mkdir, iterdir, glob, rglob, stat, rename, shutil.
+
+Do all file work inside a `TemporaryDirectory`, so no exercise leaves files behind.
+
+| # | File | Focus | What to do (acceptance) |
+|---:|---|---|---|
+| 01 | ex01_path_parts.py | name, stem, suffix | Print the parts of a path. |
+| 02 | ex02_practice_folder.py | TemporaryDirectory | Write a file in a temporary folder; show it is gone afterwards. |
+| 03 | ex03_make_folder.py | mkdir + exist_ok | Make a folder twice without an error. |
+| 04 | ex04_nested_folders.py | parents=True | Make a folder inside folders that don't exist yet. |
+| 05 | ex05_list_folder.py | iterdir | Print the names of everything in a folder. |
+| 06 | ex06_files_or_folders.py | is_file + is_dir | Say if each item is a file or a folder. |
+| 07 | ex07_find_text_files.py | glob | Print only the .txt files. |
+| 08 | ex08_search_everywhere.py | rglob | Find .txt files in a folder and the folders inside it. |
+| 09 | ex09_file_sizes.py | stat | Print each file with its size in bytes. |
+| 10 | ex10_biggest_file.py | max + key | Find the biggest file in a folder. |
+| 11 | ex11_rename_file.py | rename | Rename a file and show the folder before and after. |
+| 12 | ex12_change_ending.py | with_suffix | Rename every .txt file to .md. |
+| 13 | ex13_copy_file.py | shutil.copy | Make a backup and show both files have the same text. |
+| 14 | ex14_move_file.py | shutil.move | Move a file into another folder. |
+| 15 | ex15_delete_files.py | unlink | Delete the .tmp files and keep the rest. |
+| 16 | ex16_remove_folder.py | rmdir + rmtree | Show rmdir refuse a full folder, then use rmtree. |
+| 17 | ex17_count_lines.py | glob + read_text | Count the lines in every .txt file. |
+| 18 | ex18_number_photos.py | enumerate + rename | Rename photos to photo-01, photo-02 and so on. |
+| 19 | ex19_sort_by_type.py | suffix + move | Move files into one folder per file type. |
+| 20 | ex20_folder_report.py | combine all | Print the number of files and total size for each file type. |
