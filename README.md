@@ -160,7 +160,7 @@ Connect routes and templates into a small app with basic accounts.
 Extra stdlib-only topics beyond the playlist, in `intermediate/`: modules & imports,
 sets, comprehensions & generators, string formatting, dates & times, advanced OOP,
 regular expressions, CSV files, decorators, collections, dataclasses, SQLite databases,
-iteration tools, and errors & context managers.
+iteration tools, errors & context managers, recursion & algorithms, and files & folders.
 Each module has a lesson and its own set of exercises.
 
 ## 🛠 Tech Stack
